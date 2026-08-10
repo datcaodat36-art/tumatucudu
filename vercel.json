@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/battle/:path*", "destination": "/index.html" },
+    { "source": "/prompts", "destination": "/index.html" },
+    { "source": "/prompts/:path*", "destination": "/index.html" }
+  ]
+}
